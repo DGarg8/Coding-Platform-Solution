@@ -1,8 +1,0 @@
-// Problem: Ribbon Cut
-// Platform: codechef
-// Language: false
-// Verdict: Accepted
-// URL: https://www.codechef.com/viewsolution/1395595752
-// Solved on: 2026-11-29T04:16:35.193Z
-
-// source not captured automatically - open the solution page and copy it manually
