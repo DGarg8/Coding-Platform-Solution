@@ -1,8 +1,0 @@
-// Problem: Make Multiple
-// Platform: codechef
-// Language: unknown
-// Verdict: Accepted
-// URL: https://www.codechef.com/viewsolution/1340856671
-// Solved on: 2026-11-29T04:00:23.503Z
-
-// source not captured automatically - open the solution page and copy it manually
