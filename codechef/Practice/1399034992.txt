@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/viewsolution/1399034992
-// Solved on: 2026-11-29T03:57:41.026Z
+// Solved on: 2026-11-29T03:59:26.988Z
 
 // source not captured automatically - open the solution page and copy it manually
