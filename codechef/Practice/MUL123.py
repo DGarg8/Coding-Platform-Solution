@@ -2,11 +2,7 @@
 // Platform: codechef
 // Language: Python3​
 // Verdict: Accepted
-// URL: https://www.codechef.com/START251D/problems/MUL123
-// Solved on: 2026-11-29T03:59:55.430Z
+// URL: https://www.codechef.com/START251D/problems/MUL123?tab=statement
+// Solved on: 2026-11-29T04:01:42.338Z
 
-4
-1
-2
-3
-10
+# cook your dish here
