@@ -3,6 +3,6 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START267D/problems/EXAMRES
-// Solved on: 2026-12-02T14:49:30.907Z
+// Solved on: 2026-12-02T14:53:13.261Z
 
-35 50 35
+// source not captured automatically - open the solution page and copy it manually
