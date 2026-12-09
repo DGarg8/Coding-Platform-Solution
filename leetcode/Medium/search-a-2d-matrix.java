@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/search-a-2d-matrix/
-// Solved on: 2026-12-02T20:45:39.432Z
+// Solved on: 2026-12-09T03:48:21.828Z
 
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
